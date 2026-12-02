@@ -14,7 +14,7 @@
     <ul>
       <li>📧 Email: <a href="mailto:06.rishabhbisht@gmail.com">06.rishabhbisht@gmail.com</a></li>
       <li>💼 LinkedIn: <a href="https://linkedin.com/in/06rishabhbisht/">linkedin.com/in/06rishabhbisht/</a></li>
-      <li>🌐 Website: <a href="https://github.com/06rishabhbisht">06rishabhbisht</a></li>
+      <li>🌐 Website: <a href="https://06rishabhbisht.github.io/">06rishabhbisht</a></li>
     </ul>
   </li>
 </ul>
